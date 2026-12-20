@@ -1,0 +1,2 @@
+# Artixai
+make all 
